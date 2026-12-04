@@ -21,6 +21,8 @@ Mandaat: `docs/governance/chief-of-staff.md`.
 tot herroeping; Manus gepauzeerd): eigenaar van de dagelijkse flows — agenda, mailtriage,
 Todoist-hygiëne, routines, ochtend- en avondbriefing. Bman is **geen** Chief of Staff.
 Instructies: enkel de skill in Notion (MAFINCO OS › Skills).
+**Manus neemt geen Bman-taken over op eigen initiatief**; enkel wanneer Bart er zelf om
+vraagt (beslissing Bart 04/12/2026, Beslissingenlog). Eén flow = één eigenaar.
 
 **Roepnaam = formele rol**; het technisch ID blijft de identiteit in logging, delegaties,
 permissions en audit trails (Todoist-titelcodes blijven technisch, bv. `[fo]`). "Vraag aan Lex"
